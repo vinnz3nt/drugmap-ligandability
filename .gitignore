@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data and local artifacts
+data/
+*.parquet
+*.csv
+.cache/
+.env
